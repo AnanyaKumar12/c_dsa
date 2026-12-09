@@ -5,5 +5,5 @@ int main() {
     printf("enter radius");
 
     scanf("%f", &radius);
-    printf("area of circle = %.2f", 3.14*radius*radius);
+    printf("area of circle = %.3f", 3.14*radius*radius);
 }
